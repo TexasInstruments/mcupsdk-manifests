@@ -88,4 +88,8 @@ manifest:
   - name: tisp
     path: mcu_plus_sdk/source/tisp
     revision: refs/tags/REL.TISP.12.02.00.08
-    url: https://github.com/TexasInstruments/c7x_tisp  
+    url: https://github.com/TexasInstruments/c7x_tisp
+  - name: tinyusb
+    path: mcu_plus_sdk/source/drivers/usb/tinyusb/tinyusb
+    revision: refs/tags/0.20.0
+    url: https://github.com/hathach/tinyusb
